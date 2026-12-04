@@ -94,3 +94,15 @@ The notebook includes:
 - strategy comparison charts.
 
 What each one shows, and why it matters, is in [docs/GRAPHS.md](docs/GRAPHS.md).
+
+## ⚙️ Usage
+```bash
+pip install -r requirements.txt
+```
+- Open [`notebooks/hull-tactical-market-prediction-strategy.ipynb`](notebooks/hull-tactical-market-prediction-strategy.ipynb) on Kaggle with the competition data attached.
+- Or use the helpers:
+```python
+from src.hma import hma
+from src.allocation import binary_allocation
+from src.metric import adjusted_sharpe
+```
