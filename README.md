@@ -57,3 +57,7 @@ This project uses the Kaggle [Hull Tactical Market Prediction](https://www.kaggl
 - Handle missing values.
 - Scale with `StandardScaler`.
 - Keep strict time order and validate only on the most recent days, so there is no look-ahead. See [docs/PREPROCESSING.md](docs/PREPROCESSING.md).
+
+## 🤖 Model
+- **ElasticNet**, with L1 + L2 regularisation, picks useful signals from many noisy features.
+- A **threshold rule** turns the prediction into an allocation. See [docs/MODEL.md](docs/MODEL.md).
