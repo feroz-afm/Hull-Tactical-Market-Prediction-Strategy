@@ -118,3 +118,12 @@ assets/      banner
 
 ## 🛠️ Tools
 Python · pandas · polars · NumPy · SciPy · scikit-learn · Matplotlib · Seaborn · Kaggle. See [docs/TOOLS.md](docs/TOOLS.md).
+
+## 🗺️ Future work
+- LightGBM / XGBoost ensembles
+- Walk-forward cross-validation
+- Volatility targeting
+- Regime detection
+- Transaction costs
+
+See [docs/FUTURE_WORK.md](docs/FUTURE_WORK.md).
