@@ -130,3 +130,8 @@ See [docs/FUTURE_WORK.md](docs/FUTURE_WORK.md).
 
 ## ⚠️ Disclaimer
 This project is for research and education only. **It is not financial advice.** See [docs/DISCLAIMER.md](docs/DISCLAIMER.md).
+
+## 👤 Author
+**Md Feroz Ahmed**, CSE, Pundra University of Science & Technology · [GitHub](https://github.com/feroz-afm) · [Kaggle](https://www.kaggle.com/ferozahmedds)
+
+Licensed under the [MIT License](LICENSE).
