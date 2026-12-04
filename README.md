@@ -52,3 +52,8 @@ Details: [docs/METHODOLOGY.md](docs/METHODOLOGY.md)
 
 ## 🗂️ Dataset
 This project uses the Kaggle [Hull Tactical Market Prediction](https://www.kaggle.com/competitions/hull-tactical-market-prediction) data. It has daily rows keyed by `date_id`, with `forward_returns` and `risk_free_rate` as targets. See [docs/DATASET.md](docs/DATASET.md).
+
+## 🧹 Preprocessing
+- Handle missing values.
+- Scale with `StandardScaler`.
+- Keep strict time order and validate only on the most recent days, so there is no look-ahead. See [docs/PREPROCESSING.md](docs/PREPROCESSING.md).
