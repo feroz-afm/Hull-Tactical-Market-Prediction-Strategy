@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "Hull Tactical Market Prediction Strategy"
+authors:
+  - family-names: Ahmed
+    given-names: Md Feroz
+type: software
+license: MIT
+repository-code: "https://github.com/feroz-afm/Hull-Tactical-Market-Prediction-Strategy"
