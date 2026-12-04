@@ -5,6 +5,6 @@
 | Forward return | The market return of the next day |
 | Risk-free rate | The return of a safe asset, earned on the uninvested part |
 | Sharpe ratio | Excess return per unit of risk (volatility) |
-| HMA | Hull Moving Average, a low-lag trend line |
-| ElasticNet | Linear regression with L1 + L2 regularisation |
+| HMA | Hull Moving Average, a low-lag trend line (helper only, not used in the notebook yet) |
+| ElasticNet | Linear regression with L1 + L2 regularisation (planned model) |
 | Look-ahead bias | Using future information by mistake during validation |

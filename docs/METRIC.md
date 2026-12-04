@@ -1,9 +1,10 @@
 # Evaluation metric: volatility-adjusted Sharpe
-1. **Strategy return** each day is `rf × (1 − a) + a × forward_return`, where `a` is the allocation, between 0 and 2.
-2. **Sharpe ratio** is the mean excess return divided by its standard deviation, annualised with √252.
-3. **Volatility penalty:**
-   - If the strategy is more than 1.2× as volatile as the market, the score is reduced.
-4. **Return penalty:**
-   - If the strategy earns less than the market, the score is reduced.
+This is the competition's official score. The notebook re-implements it exactly, and so does [`src/metric.py`](../src/metric.py).
 
-So the goal is not only to beat the market. The strategy must do it **without taking much more risk**.
+1. **Strategy return:** `r_s = rf·(1 − a) + a·r_m`, where `a ∈ [0, 2]`.
+2. **Sharpe:** the geometric mean excess return divided by the standard deviation of `r_s`, then multiplied by √252.
+3. **Volatility penalty:** `1 + max(0, vol_s / vol_m − 1.2)`. Risk up to 1.2× the market is free.
+4. **Return penalty:** `1 + gap² / 100`, where `gap` is how far the strategy trails the market in annual %.
+5. **Score:** `Sharpe / (volatility penalty × return penalty)`.
+
+So the goal is to beat the market **without taking much more risk**.
