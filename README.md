@@ -75,3 +75,12 @@ See [docs/METRIC.md](docs/METRIC.md).
 - **Grid search** over strategy parameters on the most recent **120 days**, as an out-of-sample check.
 - **Threshold tuning** for binary allocation, including the 0.1 threshold.
 - **Robustness:** the same strategies are tested over **10, 30, 60 and 120-day** windows, to avoid tuning to one lucky period.
+
+## 📊 Results
+- Strategy scores for every period and threshold are printed in the notebook's comparison sections.
+- The final submission is in [`outputs/submission.parquet`](outputs/submission.parquet).
+
+Key observations:
+- Daily returns are **fat-tailed** and show **little autocorrelation**, so prediction is hard and small edges matter.
+- Strategies that **reduce exposure in volatile periods** score better on the adjusted Sharpe than always-2× leverage.
+- A setting that wins on only one window often fails on others. Multi-window testing is essential.
