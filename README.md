@@ -36,3 +36,16 @@ The task is to decide **how much to invest in the S&P 500 each day**. The alloca
 `HMA(n) = WMA(2·WMA(n/2) − WMA(n), √n)`
 
 The HMA reacts faster than a simple or exponential moving average, with less lag, so it catches trend changes earlier. An implementation is in [`src/hma.py`](src/hma.py).
+
+## 🧠 Methodology
+```mermaid
+flowchart LR
+    A[train.csv] --> B[EDA]
+    B --> C[Scale features]
+    C --> D[ElasticNet signal]
+    D --> E[Allocation 0–2]
+    E --> F[Adjusted Sharpe]
+    F --> G[Tune + validate]
+    G --> H[Submission]
+```
+Details: [docs/METHODOLOGY.md](docs/METHODOLOGY.md)
