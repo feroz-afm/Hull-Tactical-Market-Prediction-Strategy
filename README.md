@@ -142,3 +142,8 @@ Licensed under the [MIT License](LICENSE).
 | Strong positive | up to 2.0 | Leverage into the expected up-move |
 | Weak / unclear | around 1.0 or lower | Stay near market exposure |
 | Negative | 0.0 | Stay out and earn the risk-free rate |
+
+## 💡 Key insights
+1. Markets are noisy. A small but consistent edge matters more than big predictions.
+2. Controlling risk (volatility) is as important as return under this metric.
+3. Validating on several windows protects against overfitting to one market period.
