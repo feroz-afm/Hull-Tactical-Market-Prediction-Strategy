@@ -70,3 +70,8 @@ The score is an annualised Sharpe ratio, divided by two penalties:
 - a **return penalty**, when it earns less than the market.
 
 See [docs/METRIC.md](docs/METRIC.md).
+
+## 🧪 Validation
+- **Grid search** over strategy parameters on the most recent **120 days**, as an out-of-sample check.
+- **Threshold tuning** for binary allocation, including the 0.1 threshold.
+- **Robustness:** the same strategies are tested over **10, 30, 60 and 120-day** windows, to avoid tuning to one lucky period.
