@@ -1,8 +1,10 @@
-1. Pandas
-2. NumPy
-3. Polars
-4. Matplotlib
-5. Seaborn
-6. SciPy
-7. Scikit-learn
-8. Jupyter Notebook
+# Libraries & Tools
+| Tool | Used for |
+|---|---|
+| Python, Jupyter / Kaggle Notebooks | Environment |
+| pandas, polars | Data loading and manipulation |
+| NumPy, SciPy | Numerical work, statistics, optimisation |
+| scikit-learn | ElasticNet / ElasticNetCV, LinearRegression, StandardScaler |
+| Matplotlib, Seaborn | Visualisation |
+| tqdm | Progress bars |
+| kaggle_evaluation | Competition inference server |
