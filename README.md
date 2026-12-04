@@ -154,3 +154,6 @@ Licensed under the [MIT License](LICENSE).
 **Can I use it with real money?** It is not advised. See the disclaimer.
 
 **Why 0–2?** That is the competition's allowed range: no exposure up to 2× leverage.
+
+## 📚 More docs
+[Glossary](docs/GLOSSARY.md) · [References](docs/REFERENCES.md) · [Features](docs/FEATURES.md) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md)
