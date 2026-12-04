@@ -127,3 +127,6 @@ Python · pandas · polars · NumPy · SciPy · scikit-learn · Matplotlib · Se
 - Transaction costs
 
 See [docs/FUTURE_WORK.md](docs/FUTURE_WORK.md).
+
+## ⚠️ Disclaimer
+This project is for research and education only. **It is not financial advice.** See [docs/DISCLAIMER.md](docs/DISCLAIMER.md).
