@@ -1,0 +1,9 @@
+[project]
+name = "hull-tactical-strategy"
+version = "1.0.0"
+authors = [{ name = "Md Feroz Ahmed", email = "ferozahmedafm@gmail.com" }]
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
