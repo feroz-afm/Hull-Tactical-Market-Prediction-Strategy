@@ -106,3 +106,12 @@ from src.hma import hma
 from src.allocation import binary_allocation
 from src.metric import adjusted_sharpe
 ```
+
+## 🗂️ Project structure
+```
+notebooks/   Kaggle notebook
+src/         hma.py, allocation.py, metric.py
+docs/        dataset, preprocessing, model, metric, methodology, graphs, tools, features, future work, disclaimer
+outputs/     submission.parquet
+assets/      banner
+```
