@@ -16,3 +16,10 @@
 
 ## 📌 Overview
 The task is to decide **how much to invest in the S&P 500 each day**. The allocation goes from **0** (no exposure) to **2** (2× leverage). The aim is to beat the market on a **volatility-adjusted Sharpe** score, without taking extra risk.
+
+## 🎯 Problem
+| | |
+|---|---|
+| Input | Daily market, macro, rate, price, volatility, sentiment and momentum features |
+| Output | Allocation `a ∈ [0, 2]` for the next day |
+| Metric | Sharpe ratio, penalised for extra volatility (above 1.2× the market) and for under-performing the market |
