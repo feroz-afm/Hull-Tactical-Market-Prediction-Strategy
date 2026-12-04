@@ -61,3 +61,12 @@ This project uses the Kaggle [Hull Tactical Market Prediction](https://www.kaggl
 ## 🤖 Model
 - **ElasticNet**, with L1 + L2 regularisation, picks useful signals from many noisy features.
 - A **threshold rule** turns the prediction into an allocation. See [docs/MODEL.md](docs/MODEL.md).
+
+## 📏 Evaluation metric
+Strategy return = `rf·(1−a) + a·forward_return`.
+
+The score is an annualised Sharpe ratio, divided by two penalties:
+- a **volatility penalty**, when the strategy is more than 1.2× as volatile as the market,
+- a **return penalty**, when it earns less than the market.
+
+See [docs/METRIC.md](docs/METRIC.md).
