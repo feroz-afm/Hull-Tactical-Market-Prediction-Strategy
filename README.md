@@ -135,3 +135,10 @@ This project is for research and education only. **It is not financial advice.**
 **Md Feroz Ahmed**, CSE, Pundra University of Science & Technology · [GitHub](https://github.com/feroz-afm) · [Kaggle](https://www.kaggle.com/ferozahmedds)
 
 Licensed under the [MIT License](LICENSE).
+
+## 🔁 How the allocation works
+| Predicted signal | Allocation | Meaning |
+|---|---|---|
+| Strong positive | up to 2.0 | Leverage into the expected up-move |
+| Weak / unclear | around 1.0 or lower | Stay near market exposure |
+| Negative | 0.0 | Stay out and earn the risk-free rate |
