@@ -23,3 +23,11 @@ The task is to decide **how much to invest in the S&P 500 each day**. The alloca
 | Input | Daily market, macro, rate, price, volatility, sentiment and momentum features |
 | Output | Allocation `a ∈ [0, 2]` for the next day |
 | Metric | Sharpe ratio, penalised for extra volatility (above 1.2× the market) and for under-performing the market |
+
+## ✨ Features
+- Exploratory analysis of returns, volatility and autocorrelation
+- Re-implementation of the competition metric
+- Return simulation for stress-testing
+- Grid search and threshold tuning
+- Robustness checks over several periods
+- Kaggle inference-server submission
