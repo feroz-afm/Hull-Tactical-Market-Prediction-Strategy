@@ -13,3 +13,6 @@
 ![Polars](https://img.shields.io/badge/Polars-CD792C)
 ![Kaggle](https://img.shields.io/badge/Kaggle-Competition-20BEFF?logo=kaggle&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
+
+## 📌 Overview
+The task is to decide **how much to invest in the S&P 500 each day**. The allocation goes from **0** (no exposure) to **2** (2× leverage). The aim is to beat the market on a **volatility-adjusted Sharpe** score, without taking extra risk.
