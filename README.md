@@ -84,3 +84,13 @@ Key observations:
 - Daily returns are **fat-tailed** and show **little autocorrelation**, so prediction is hard and small edges matter.
 - Strategies that **reduce exposure in volatile periods** score better on the adjusted Sharpe than always-2× leverage.
 - A setting that wins on only one window often fails on others. Multi-window testing is essential.
+
+## 📈 Graphs
+The notebook includes:
+- the returns histogram with a normal curve,
+- a Q-Q plot,
+- rolling volatility,
+- autocorrelation,
+- strategy comparison charts.
+
+What each one shows, and why it matters, is in [docs/GRAPHS.md](docs/GRAPHS.md).
