@@ -147,3 +147,10 @@ Licensed under the [MIT License](LICENSE).
 1. Markets are noisy. A small but consistent edge matters more than big predictions.
 2. Controlling risk (volatility) is as important as return under this metric.
 3. Validating on several windows protects against overfitting to one market period.
+
+## ❓ FAQ
+**Is this a trading bot?** No. It is a research and competition notebook.
+
+**Can I use it with real money?** It is not advised. See the disclaimer.
+
+**Why 0–2?** That is the competition's allowed range: no exposure up to 2× leverage.
