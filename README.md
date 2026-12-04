@@ -115,3 +115,6 @@ docs/        dataset, preprocessing, model, metric, methodology, graphs, tools, 
 outputs/     submission.parquet
 assets/      banner
 ```
+
+## 🛠️ Tools
+Python · pandas · polars · NumPy · SciPy · scikit-learn · Matplotlib · Seaborn · Kaggle. See [docs/TOOLS.md](docs/TOOLS.md).
