@@ -31,3 +31,8 @@ The task is to decide **how much to invest in the S&P 500 each day**. The alloca
 - Grid search and threshold tuning
 - Robustness checks over several periods
 - Kaggle inference-server submission
+
+## 📐 Hull Moving Average
+`HMA(n) = WMA(2·WMA(n/2) − WMA(n), √n)`
+
+The HMA reacts faster than a simple or exponential moving average, with less lag, so it catches trend changes earlier. An implementation is in [`src/hma.py`](src/hma.py).
